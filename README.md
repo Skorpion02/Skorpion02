@@ -1,95 +1,60 @@
-<h1 align="center">Hello! 👋 I'm Roberto de Gouveia</h1>
-<h3 align="center">Programmer and Data Engineer | Passionate about technology and continuous learning</h3>
+<h1 align="center">Roberto De Gouveia</h1>
 
 <p align="center">
-  <a href="https://skorpion02.github.io/"><img src="https://img.shields.io/badge/🌐%20Visita%20mi%20Portfolio-E8BF96?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/Skorpion02"><img src="https://komarev.com/ghpvc/?username=Skorpion02&label=Visitas&style=for-the-badge&color=52526c" alt="Profile Views" /></a>
-</p>
-
-![Banner 3D](https://raw.githubusercontent.com/Skorpion02/Skorpion02.github.io/main/assets/imgs/about/Banner_3D_final.png)
-
----
-
-### 🚀 About Me
-
-I am a multidisciplinary IT professional with over 3 years of experience in technical support, process automation, and data analysis. I specialize in:
-
-- Developing solutions with **Python**, **SQL**, **Power BI**, and **Tableau**
-- Automating tasks with **CMD scripts, PowerShell, and Python**
-- Data visualization and creating interactive dashboards
-- Implementing systems like **pfSense**, **NAS**, and network tools
-- Web development with **JavaScript**, **React**, **Node.js**, **Laravel**, among others
-
-📍 Based in Madrid, Spain
-
-🎓 Master's student in Artificial Intelligence and Data Science at *IMMUNE Technology Institute*
-
-🌐 Connect with Me: [LinkedIn](https://linkedin.com/in/roberto-andrés-de-gouveia-de-andrade/) 
-
-
----
-
-### 🛠️ Technologies and Tools
-
-## Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
----
-
-## Frameworks and Web
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3B4A8B?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-76B900?style=for-the-badge&logo=seaborn&logoColor=white)
-
-
----
-
-## Databases and Analysis
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
----
-
-## Machine Learning
-
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-005FE4?style=for-the-badge&logo=xgboost&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge&logo=lightgbm&logoColor=black)
-
----
-
-## DevOps and Others
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![pfSense](https://img.shields.io/badge/pfSense-2196F3?style=for-the-badge&logo=pfsense&logoColor=white)
-![Gdown](https://img.shields.io/badge/Gdown-FFB63A?style=for-the-badge&logo=python&logoColor=black)
-
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Skorpion02&show_icons=true&theme=radical" />
+  <b>Data &amp; AI Engineer | ML · LLM Agents · Analytics</b><br/>
+  📍 Madrid, Spain
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Skorpion02&layout=compact&theme=radical" />
+  <a href="https://skorpion02.github.io/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/roberto-andres-de-gouveia-de-andrade/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Skorpion02/Skorpion02.github.io/main/assets/imgs/about/Banner_3D_final.png" width="70%" alt="Roberto De Gouveia, 3D profile banner" />
 </p>
 
 ---
+
+### About me
+
+AI Engineer at **SmartMind** since April 2026. Before that, 4+ years at Corporate Mobile Recycling in technical support, process automation and data analysis.
+I hold a Master's in Artificial Intelligence and Data Science from IMMUNE Technology Institute.
+I build local-first LLM tools and multi-agent systems, train machine learning models, and turn data into SQL and Power BI analyses.
+
+---
+
+### Featured projects
+
+<p align="center">
+  <a href="https://github.com/Skorpion02/Jobfit"><img src="https://raw.githubusercontent.com/Skorpion02/Jobfit/main/assets/Banner.png" width="80%" alt="JobFit Agent banner" /></a>
+</p>
+
+- **[Jobfit](https://github.com/Skorpion02/Jobfit)**: tailoring a CV to every job offer is slow, and online tools see your data. This local AI agent audits the posting, scores your CV fit and rewrites the CV for ATS, entirely on your machine.<br/>
+  `Python` `LM Studio` `Sentence Transformers` `Gradio`
+- **[Comite_IAs](https://github.com/Skorpion02/Comite_IAs)**: a committee of five CrewAI agents (ATS specialist, tech lead, HR recruiter, hiring manager, CV coach) evaluates a CV against a job offer and returns a weighted score with three concrete fixes.<br/>
+  `Python` `CrewAI` `Groq` `LM Studio`
+- **[RutaB](https://github.com/Skorpion02/RutaB)** · [live demo](https://skorpion02.github.io/RutaB/RutaB.html): the Spanish driving-theory syllabus (DGT permit B) turned into a game, with 18 stages, 153 interactive sections and 111 traffic signs drawn in CSS, in one dependency-free HTML file.<br/>
+  `HTML` `CSS` `JavaScript`
+- **[flowers_classifier_advanced](https://github.com/Skorpion02/flowers_classifier_advanced)**: multimodal flower classifier that fuses MobileNetV2 transfer learning on images with tabular metadata, reaching 84.9% validation accuracy on 5 classes.<br/>
+  `Python` `TensorFlow` `scikit-learn`
+
+---
+
+### Tech stack
+
+| | |
+|---|---|
+| **Data / ML** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) |
+| **AI / LLM** | ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white) ![LM Studio](https://img.shields.io/badge/LM_Studio-4B32C3?style=flat-square&logo=lmstudio&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white) |
+| **Analytics** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) |
+| **Web** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+Also worked with: Java · C# · PHP · Angular · Laravel
+
+---
+
+### Currently building
+
+Building local-first AI tools for job seekers (Jobfit, Comite_IAs) and interactive learning apps (RutaB).
