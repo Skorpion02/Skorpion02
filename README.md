@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Skorpion02/Skorpion02.github.io/main/assets/imgs/about/Banner_3D_final.png" width="70%" alt="Roberto De Gouveia, 3D profile banner" />
+  <img src="assets/banner.png" width="90%" alt="Roberto De Gouveia, Data &amp; AI Engineer banner" />
 </p>
 
 ---
